@@ -7,12 +7,12 @@
 # ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
 
 
-id: your.package.id
-canonical: http://your.canonical.url/fhir
-url: http://your.canonical.url/fhir/ImplementationGuide/your.package.id
-name: YourIgComputableName
-title: "Your IG Title"
-description: A sample FHIR Implementation Guide to create capacity among the community.
+id: botswana.hie.fhir
+canonical: http://moh.bw.org
+url: http://moh.bw.org/fhir/ImplementationGuide/botswana.hie.fhir
+name: BotswanaHIE
+title: "Botswana FHIR Implementation Guide"
+description: A sample FHIR Implementation Guide to create capacity among the community - botswana Hfir.
 status: active
 license: CC0-1.0
 date: 2025-07-01
@@ -37,16 +37,16 @@ releaseLabel: ci-build # ci-build | draft | qa-preview | ballot | trial-use | re
 # as IG.publisher.  The contact details and/or additional publishers
 # will be translated into IG.contact values.
 publisher:
-  name: Og Ai
-  url: https://organization.url/
-  email: info@someorg.org
+  name: Ogaufi
+  url: https://github.com/Open_Source-Botswana
+  email: ogaufimokopakgosi3@gmail.com
 
 # ContactDetail is required by the template.
 contact:
-  - name: Richard Langford
+  - name: Ogaufi Mokopakgosi
     telecom:
       - system: email
-        value: richard.langford@jembi.org
+        value: ogaufimokopakgosi3@gmail.com
         use: work
 
 # The jurisdiction can be a single item or a list. The FHIR Shorthand
